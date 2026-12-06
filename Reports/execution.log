@@ -17098,3 +17098,81 @@
 12:17:17.849 [TestNG-PoolService-0] INFO  ReusableComponents.sendKeysInElement(ReusableComponents.java:117) - srvntmv25@gmail.com is typed in element: [[FirefoxDriver: firefox on WINDOWS (a0824284-a38c-4c81-a714-02677f25108c)] -> id: Username] successfully
 12:17:18.018 [TestNG-PoolService-0] INFO  ReusableComponents.sendKeysInElement(ReusableComponents.java:117) - Srvn1991 is typed in element: [[FirefoxDriver: firefox on WINDOWS (a0824284-a38c-4c81-a714-02677f25108c)] -> id: Password] successfully
 12:17:29.590 [TestNG-PoolService-0] INFO  ReusableComponents.clickOnElement(ReusableComponents.java:86) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' passed
+17:40:14.070 [TestNG-test=Test-1] INFO  MineKarma.dataProvForUsers(MineKarma.java:33) - Data provider configured
+17:40:43.080 [TestNG-PoolService-0] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:40:50.920 [TestNG-PoolService-2] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:40:51.441 [TestNG-PoolService-1] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:41:06.678 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:41:12.667 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:41:13.532 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:41:26.953 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:41:33.019 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:41:33.837 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:41:51.481 [TestNG-test=Test-1] INFO  MineKarma.dataProvForUsers(MineKarma.java:33) - Data provider configured
+17:42:31.506 [TestNG-PoolService-0] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:42:34.736 [TestNG-PoolService-2] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:42:44.713 [TestNG-PoolService-1] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:42:57.705 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:43:00.212 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:43:08.248 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:43:18.117 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:43:20.739 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:43:28.599 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:43:38.648 [TestNG-PoolService-0] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:43:41.471 [TestNG-PoolService-2] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:43:48.960 [TestNG-PoolService-1] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:43:58.953 [TestNG-PoolService-0] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:44:01.806 [TestNG-PoolService-2] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:44:09.448 [TestNG-PoolService-1] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:44:19.175 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+17:44:22.132 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+17:44:29.678 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+17:44:47.923 [TestNG-PoolService-0] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:44:57.811 [TestNG-PoolService-2] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:45:09.043 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:45:20.237 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:45:22.887 [TestNG-PoolService-1] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:45:29.738 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:45:40.815 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:45:43.516 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:45:49.962 [TestNG-PoolService-0] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:46:01.031 [TestNG-PoolService-2] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:46:03.824 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:46:10.272 [TestNG-PoolService-0] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:46:21.491 [TestNG-PoolService-2] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:46:24.279 [TestNG-PoolService-1] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:46:30.490 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+17:46:41.860 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+17:46:44.520 [TestNG-PoolService-1] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:47:04.755 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+17:47:05.305 [TestNG-PoolService-0] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:47:24.119 [TestNG-PoolService-2] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:47:28.034 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:47:43.394 [TestNG-PoolService-1] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:47:44.858 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:47:49.122 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:48:04.198 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:48:05.259 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:48:09.835 [TestNG-PoolService-0] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:48:24.425 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:48:25.406 [TestNG-PoolService-2] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:48:30.289 [TestNG-PoolService-0] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:48:44.905 [TestNG-PoolService-1] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:48:45.902 [TestNG-PoolService-2] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:48:50.623 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+17:49:05.104 [TestNG-PoolService-1] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:49:06.179 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+17:49:17.589 [TestNG-PoolService-0] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:49:25.554 [TestNG-PoolService-1] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+17:49:37.043 [TestNG-PoolService-2] INFO  MineKarma.mineKarma(MineKarma.java:41) - New test created
+17:49:39.492 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:49:57.580 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-user-anonymous']' failed
+17:50:00.996 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:50:17.792 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.cssSelector: [data-cy='header-button-login']' failed
+17:50:21.336 [TestNG-PoolService-0] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:50:37.896 [TestNG-PoolService-2] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Username' failed
+17:50:41.487 [TestNG-PoolService-0] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:50:58.153 [TestNG-PoolService-2] ERROR ReusableComponents.sendKeysInElement(ReusableComponents.java:121) - Send keys to element: Proxy element for: AjaxElementLocator 'By.id: Password' failed
+17:51:01.785 [TestNG-PoolService-0] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+17:51:18.307 [TestNG-PoolService-2] ERROR ReusableComponents.clickOnElement(ReusableComponents.java:90) - Click on element: Proxy element for: AjaxElementLocator 'By.xpath: //button[@name='button']' failed
+06:56:11.338 [TestNG-test=Test-1] INFO  MineKarma.dataProvForUsers(MineKarma.java:33) - Data provider configured

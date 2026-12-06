@@ -30,7 +30,7 @@ public class LoginPage extends BasePage{
 	By UserName = By.id("Username");
 	
 	public BasePage login(String userName, String password) {
-		clickOnElement(userAccountButton);
+		clickOnElement(profileButton);
 		clickOnElement(userLoginButton);
 		sendKeysInElement(userNameField, userName);
 		sendKeysInElement(userPasswordField, password);

@@ -21,7 +21,7 @@ public class BasePage extends ReusableComponents {
 	@FindBy(css = "[data-cy='header-button-user-anonymous']")
 	WebElement userAccountButton;
 
-	@FindBy(css = "[data-cy='header-button-login']")
+	@FindBy(xpath = "//button[text()='LOG IN']")
 	WebElement userLoginButton;
 
 	@FindBy(xpath = "//button[@aria-label='VIP']")
